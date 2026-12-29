@@ -36,5 +36,5 @@ An end-to-end hotel analytics project built in **Microsoft Excel**, focused on c
 This pulls the cancellation rate from the PivotTable, so the KPI card updates with the slicers.
 
 ## Files
-- `Hotel_Booking_Final_Project_v2.xlsx`: data, PivotTables, insights and dashboard
+- `Hotel_Booking_Final_Project_v2_1.xlsx`: data, PivotTables, insights and dashboard
 - `dashboard_overview.png`: dashboard screenshot
